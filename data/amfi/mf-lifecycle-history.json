@@ -1,3 +1,1714 @@
 {
- "events": []
+ "events": [
+  {
+   "date": "2026-12-03",
+   "added": [
+    {
+     "code": 154796,
+     "name": "Samco Equity Savings Fund"
+    },
+    {
+     "code": 154797,
+     "name": "Samco Equity Savings Fund"
+    },
+    {
+     "code": 154855,
+     "name": "UTI Nifty India New Age Consumption Index Fund"
+    },
+    {
+     "code": 154856,
+     "name": "UTI Nifty India New Age Consumption Index Fund"
+    },
+    {
+     "code": 154858,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VB (136 Days)"
+    },
+    {
+     "code": 154859,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VB (136 Days)"
+    },
+    {
+     "code": 154860,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VB (136 Days)"
+    },
+    {
+     "code": 154861,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VB (136 Days)"
+    },
+    {
+     "code": 154862,
+     "name": "Kotak Nifty Realty Index Fund"
+    },
+    {
+     "code": 154863,
+     "name": "Kotak Nifty Realty Index Fund"
+    },
+    {
+     "code": 154864,
+     "name": "Kotak Nifty Realty Index Fund"
+    },
+    {
+     "code": 154865,
+     "name": "Kotak Nifty Realty Index Fund"
+    },
+    {
+     "code": 154866,
+     "name": "UTI Financial Services Debt Fund"
+    },
+    {
+     "code": 154867,
+     "name": "UTI Financial Services Debt Fund"
+    },
+    {
+     "code": 154868,
+     "name": "UTI Financial Services Debt Fund"
+    },
+    {
+     "code": 154869,
+     "name": "UTI Financial Services Debt Fund"
+    },
+    {
+     "code": 154870,
+     "name": "Invesco India Silver ETF"
+    },
+    {
+     "code": 154871,
+     "name": "Invesco India Silver ETF Fund of Fund"
+    },
+    {
+     "code": 154872,
+     "name": "Invesco India Silver ETF Fund of Fund"
+    },
+    {
+     "code": 154873,
+     "name": "Invesco India Silver ETF Fund of Fund"
+    },
+    {
+     "code": 154874,
+     "name": "Invesco India Silver ETF Fund of Fund"
+    },
+    {
+     "code": 154875,
+     "name": "Edelweiss Nifty Energy ETF"
+    },
+    {
+     "code": 154876,
+     "name": "Abakkus Dynamic Asset Allocation Fund - Direct Plan - Growth"
+    },
+    {
+     "code": 154877,
+     "name": "Abakkus Dynamic Asset Allocation Fund - Regular Plan - Growth"
+    },
+    {
+     "code": 154878,
+     "name": "Kotak Fixed Maturity Plan Series 336"
+    },
+    {
+     "code": 154879,
+     "name": "Kotak Fixed Maturity Plan Series 336"
+    },
+    {
+     "code": 154880,
+     "name": "Kotak Fixed Maturity Plan Series 336"
+    },
+    {
+     "code": 154881,
+     "name": "Kotak Fixed Maturity Plan Series 336"
+    },
+    {
+     "code": 154882,
+     "name": "quant Silver ETF FOF"
+    },
+    {
+     "code": 154883,
+     "name": "quant Silver ETF FOF"
+    },
+    {
+     "code": 154884,
+     "name": "quant Silver ETF FOF"
+    },
+    {
+     "code": 154885,
+     "name": "quant Silver ETF FOF"
+    },
+    {
+     "code": 154886,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days)"
+    },
+    {
+     "code": 154887,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days)"
+    },
+    {
+     "code": 154888,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days)"
+    },
+    {
+     "code": 154889,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan- Series VC (114 Days)"
+    },
+    {
+     "code": 154890,
+     "name": "HDFC Charity Fund for Cancer Cure (Feb 2030)"
+    },
+    {
+     "code": 154891,
+     "name": "HDFC Charity Fund for Cancer Cure (Feb 2030)"
+    },
+    {
+     "code": 154892,
+     "name": "HDFC Charity Fund for Cancer Cure (Feb 2030)"
+    },
+    {
+     "code": 154893,
+     "name": "HDFC Charity Fund for Cancer Cure (Feb 2030)"
+    },
+    {
+     "code": 154894,
+     "name": "Invesco India BSE Top 10 Banks ETF"
+    },
+    {
+     "code": 154895,
+     "name": "Invesco India Nifty Metal Index Fund - Regular Plan - Growth"
+    },
+    {
+     "code": 154896,
+     "name": "Invesco India Nifty Metal Index Fund - Regular Plan - IDCW"
+    },
+    {
+     "code": 154897,
+     "name": "Invesco India Nifty Metal Index Fund - Direct Plan - Growth"
+    },
+    {
+     "code": 154900,
+     "name": "Invesco India Nifty Metal Index Fund - Direct Plan - IDCW"
+    },
+    {
+     "code": 154901,
+     "name": "DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days"
+    },
+    {
+     "code": 154902,
+     "name": "DSP Fixed Maturity Plan (FMP) - Series 280 - 90 Days"
+    },
+    {
+     "code": 154903,
+     "name": "SBI BSE India Defence ETF FOF - Direct Plan - IDCW"
+    },
+    {
+     "code": 154908,
+     "name": "SBI BSE India Defence ETF FOF - Direct Plan - Growth"
+    },
+    {
+     "code": 154909,
+     "name": "SBI BSE India Defence ETF FOF - Regular Plan - Growth"
+    },
+    {
+     "code": 154910,
+     "name": "SBI BSE India Defence ETF FOF - Regular Plan - IDCW"
+    },
+    {
+     "code": 154911,
+     "name": "WhiteOak Capital Contra Fund Direct Plan Growth"
+    },
+    {
+     "code": 154912,
+     "name": "WhiteOak Capital Contra Fund Regular Plan Growth"
+    },
+    {
+     "code": 154913,
+     "name": "Kotak Nifty Pharma Index Fund - Direct Plan - Growth"
+    },
+    {
+     "code": 154914,
+     "name": "Kotak Nifty Pharma Index Fund - Direct Plan - IDCW Option"
+    },
+    {
+     "code": 154915,
+     "name": "Kotak Nifty Pharma Index Fund - Regular Plan - Growth"
+    },
+    {
+     "code": 154916,
+     "name": "Kotak Nifty Pharma Index Fund - Regular Plan - IDCW Option"
+    },
+    {
+     "code": 154917,
+     "name": "Bandhan Nifty Commodities Index Fund - Direct Plan - Growth"
+    },
+    {
+     "code": 154918,
+     "name": "Bandhan Nifty Commodities Index Fund - Regular Plan - Growth"
+    },
+    {
+     "code": 154919,
+     "name": "Nippon India CRISIL-IBX SDL-June 2037-Index Fund"
+    },
+    {
+     "code": 154920,
+     "name": "Nippon India CRISIL-IBX SDL-June 2037-Index Fund-"
+    },
+    {
+     "code": 154921,
+     "name": "Mirae Asset Contra Fund - Direct Plan - Growth"
+    },
+    {
+     "code": 154922,
+     "name": "Mirae Asset Contra Fund - Direct Plan - IDCW"
+    },
+    {
+     "code": 154923,
+     "name": "Mirae Asset Contra Fund - Regular Plan - IDCW"
+    },
+    {
+     "code": 154924,
+     "name": "Mirae Asset Contra Fund - Regular Plan - Growth"
+    },
+    {
+     "code": 154925,
+     "name": "Invesco India Financial Services Debt Fund - Regular Plan - Growth"
+    },
+    {
+     "code": 154926,
+     "name": "Invesco India Financial Services Debt Fund - Regular Plan - Weekly IDCW (Payout/Reinvestment)"
+    },
+    {
+     "code": 154927,
+     "name": "Invesco India Financial Services Debt Fund - Regular Plan - Daily IDCW (Reinvestment)"
+    },
+    {
+     "code": 154928,
+     "name": "Invesco India Financial Services Debt Fund - Regular Plan - Monthly IDCW (Payout/Reinvestment)"
+    },
+    {
+     "code": 154929,
+     "name": "Invesco India Financial Services Debt Fund - Regular Plan - Discretionary IDCW (Payout/Reinvestment)"
+    },
+    {
+     "code": 154930,
+     "name": "Invesco India Financial Services Debt Fund - Direct Plan - Growth"
+    },
+    {
+     "code": 154931,
+     "name": "Invesco India Financial Services Debt Fund - Direct Plan - Daily IDCW (Reinvestment)"
+    },
+    {
+     "code": 154932,
+     "name": "Invesco India Financial Services Debt Fund - Direct Plan - Weekly IDCW (Payout/Reinvestment)"
+    },
+    {
+     "code": 154933,
+     "name": "Invesco India Financial Services Debt Fund - Direct Plan - Monthly IDCW (Payout/Reinvestment)"
+    },
+    {
+     "code": 154934,
+     "name": "Invesco India Financial Services Debt Fund - Direct Plan - Discretionary IDCW (Payout/Reinvestment)"
+    },
+    {
+     "code": 154935,
+     "name": "quant Nifty Next 50 Index Fund - Growth Option - Direct Plan"
+    },
+    {
+     "code": 154936,
+     "name": "quant Nifty Next 50 Index Fund - Growth Option - Regular Plan"
+    },
+    {
+     "code": 154937,
+     "name": "quant Nifty Next 50 Index Fund - IDCW Option - Direct Plan"
+    },
+    {
+     "code": 154938,
+     "name": "quant Nifty Next 50 Index Fund - IDCW Option - Regular Plan"
+    },
+    {
+     "code": 154939,
+     "name": "Motilal Oswal Nifty 10 yr Benchmark G-Sec ETF"
+    },
+    {
+     "code": 154940,
+     "name": "Motilal Oswal Nifty500 Growth 50 ETF"
+    },
+    {
+     "code": 154941,
+     "name": "Motilal Oswal Nifty PSU Bank ETF"
+    },
+    {
+     "code": 154942,
+     "name": "Motilal Oswal Nifty Private Bank ETF"
+    },
+    {
+     "code": 154943,
+     "name": "Motilal Oswal Nifty REITS & Realty ETF"
+    },
+    {
+     "code": 154944,
+     "name": "TRUSTMF BALANCED ADVANTAGE FUND-DIRECT PLAN- GROWTH"
+    },
+    {
+     "code": 154945,
+     "name": "TRUSTMF BALANCED ADVANTAGE FUND-REGULAR PLAN- GROWTH"
+    },
+    {
+     "code": 154946,
+     "name": "DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund"
+    },
+    {
+     "code": 154947,
+     "name": "DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund - Regular - IDCW"
+    },
+    {
+     "code": 154948,
+     "name": "DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund- Direct - Growth"
+    },
+    {
+     "code": 154950,
+     "name": "DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund - Direct - IDCW"
+    },
+    {
+     "code": 154951,
+     "name": "Canara Robeco Arbitrage Fund-Direct Plan-Growth"
+    },
+    {
+     "code": 154952,
+     "name": "Shriram Large & Mid Cap Fund-Direct-IDCW"
+    },
+    {
+     "code": 154953,
+     "name": "Shriram Large & Mid Cap Fund-Direct-IDCW Payout"
+    },
+    {
+     "code": 154954,
+     "name": "Shriram Large & Mid Cap Fund-Regular-IDCW Payout"
+    },
+    {
+     "code": 154955,
+     "name": "Shriram Large & Mid Cap Fund-Regular-IDCW Reinvestment"
+    },
+    {
+     "code": 154956,
+     "name": "Shriram Large & Mid Cap Fund-Direct-Growth"
+    },
+    {
+     "code": 154957,
+     "name": "Shriram Large & Mid Cap Fund-Regular-Growth"
+    },
+    {
+     "code": 154958,
+     "name": "Canara Robeco Arbitrage Fund-Direct Plan-IDCW"
+    },
+    {
+     "code": 154959,
+     "name": "Canara Robeco Arbitrage Fund-Regular Plan-IDCW"
+    },
+    {
+     "code": 154960,
+     "name": "Canara Robeco Arbitrage Fund-Regular Plan-Growth"
+    },
+    {
+     "code": 154961,
+     "name": "JioBlackRock Life Cycle Fund 2056 - Regular Plan - Growth Option"
+    },
+    {
+     "code": 154962,
+     "name": "JioBlackRock Life Cycle Fund 2056 - Direct Plan - Growth Option"
+    },
+    {
+     "code": 154963,
+     "name": "JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Regular Plan - Growth Option"
+    },
+    {
+     "code": 154964,
+     "name": "JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund - Direct Plan - Growth Plan"
+    },
+    {
+     "code": 154965,
+     "name": "JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Regular Plan - Growth Option"
+    },
+    {
+     "code": 154966,
+     "name": "JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund - Direct Plan - Growth Option"
+    },
+    {
+     "code": 154967,
+     "name": "Axis Nifty LargeMidcap 250 Index Fund"
+    },
+    {
+     "code": 154968,
+     "name": "Axis Nifty LargeMidcap 250 Index Fund -"
+    },
+    {
+     "code": 154969,
+     "name": "quant Diversified Equity All Cap Active FOF - Growth Option - Direct Plan"
+    },
+    {
+     "code": 154970,
+     "name": "quant Diversified Equity All Cap Active FOF - Growth Option - Regular Plan"
+    },
+    {
+     "code": 154971,
+     "name": "quant Diversified Equity All Cap Active FOF - IDCW Option - Direct Plan"
+    },
+    {
+     "code": 154972,
+     "name": "quant Diversified Equity All Cap Active FOF - IDCW Option - Regular Plan"
+    },
+    {
+     "code": 154973,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days) - Direct Growth"
+    },
+    {
+     "code": 154974,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)"
+    },
+    {
+     "code": 154975,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)-Direct IDCW"
+    },
+    {
+     "code": 154976,
+     "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)-Regular IDCW"
+    },
+    {
+     "code": 154977,
+     "name": "Nippon India Nifty India Defence ETF"
+    },
+    {
+     "code": 154978,
+     "name": "Nippon India Nifty India Defence Index Fund"
+    },
+    {
+     "code": 154979,
+     "name": "Nippon India Nifty India Defence Index Fund-"
+    },
+    {
+     "code": 154980,
+     "name": "Edelweiss Money Market Fund - Regular Plan- Weekly IDCW Option"
+    },
+    {
+     "code": 154981,
+     "name": "Edelweiss Money Market Fund - Direct Plan- Weekly IDCW Option"
+    },
+    {
+     "code": 154982,
+     "name": "Tata Nifty Metal Index Fund-Regular Plan-IDCW Reinvestment"
+    },
+    {
+     "code": 154983,
+     "name": "Kotak Fixed Maturity Plan Series 337 - Direct Plan - Growth"
+    },
+    {
+     "code": 154984,
+     "name": "Kotak Fixed Maturity Plan Series 337 - Direct Plan - IDCW Payout"
+    },
+    {
+     "code": 154985,
+     "name": "Kotak Fixed Maturity Plan Series 337 - Regular Plan - IDCW Payout"
+    },
+    {
+     "code": 154986,
+     "name": "Kotak Fixed Maturity Plan Series 337 - Regular Plan - Growth"
+    },
+    {
+     "code": 154987,
+     "name": "Tata Nifty Metal Index Fund-Regular Plan-Growth"
+    },
+    {
+     "code": 154988,
+     "name": "Tata Nifty Metal Index Fund-Direct Plan-IDCW Reinvestment"
+    },
+    {
+     "code": 154989,
+     "name": "Tata Nifty Metal Index Fund-Direct Plan-Growth"
+    },
+    {
+     "code": 154990,
+     "name": "Tata Nifty Metal Index Fund-Direct Plan-IDCW Payout"
+    },
+    {
+     "code": 154991,
+     "name": "Tata Nifty Metal Index Fund-Regular Plan-IDCW Payout"
+    },
+    {
+     "code": 154992,
+     "name": "Kotak Nifty Infrastructure Index Fund - Regular Plan - IDCW"
+    },
+    {
+     "code": 154993,
+     "name": "Kotak Nifty Infrastructure Index Fund - Direct Plan - Growth"
+    },
+    {
+     "code": 154994,
+     "name": "Kotak Nifty Infrastructure Index Fund - Direct Plan - IDCW"
+    },
+    {
+     "code": 154995,
+     "name": "Kotak Nifty Infrastructure Index Fund - Regular Plan - Growth"
+    },
+    {
+     "code": 154996,
+     "name": "Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Direct Plan - Growth"
+    },
+    {
+     "code": 154997,
+     "name": "Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund - Regular Plan Plan - Growth"
+    }
+   ],
+   "removed": [
+    {
+     "code": 150851,
+     "name": "Axis Nifty SDL September 2026 Debt Index Fund"
+    },
+    {
+     "code": 150852,
+     "name": "Axis Nifty SDL September 2026 Debt Index Fund"
+    },
+    {
+     "code": 150853,
+     "name": "Axis Nifty SDL September 2026 Debt Index Fund"
+    },
+    {
+     "code": 150854,
+     "name": "Axis Nifty SDL September 2026 Debt Index Fund"
+    },
+    {
+     "code": 153050,
+     "name": "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund"
+    },
+    {
+     "code": 153051,
+     "name": "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund"
+    },
+    {
+     "code": 153052,
+     "name": "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund"
+    },
+    {
+     "code": 153053,
+     "name": "Axis CRISIL-IBX AAA Bond Financial Services - Sep 2027 Index Fund"
+    },
+    {
+     "code": 153172,
+     "name": "Axis CRISIL-IBX AAA Bond NBFC-HFC - Jun 2027 Index Fund"
+    },
+    {
+     "code": 153173,
+     "name": "Axis CRISIL-IBX AAA Bond NBFC-HFC - Jun 2027 Index Fund"
+    },
+    {
+     "code": 153174,
+     "name": "Axis CRISIL-IBX AAA Bond NBFC-HFC - Jun 2027 Index Fund"
+    },
+    {
+     "code": 153175,
+     "name": "Axis CRISIL-IBX AAA Bond NBFC-HFC - Jun 2027 Index Fund"
+    },
+    {
+     "code": 154126,
+     "name": "Sundaram Income Plus Arbitrage Active FoF Fund-Regular-IDCW Reinvestment"
+    },
+    {
+     "code": 154128,
+     "name": "Sundaram Income Plus Arbitrage Active FoF Fund-Direct-IDCW Reinvestment"
+    }
+   ],
+   "renamed": [
+    {
+     "code": 152156,
+     "from": "Zerodha Nifty LargeMidcap 250 Index Fund",
+     "to": "Zerodha CASE Nifty LargeMidcap 250 Index Fund"
+    },
+    {
+     "code": 152157,
+     "from": "Zerodha ELSS Tax Saver Nifty LargeMidcap 250 Index Fund",
+     "to": "Zerodha CASE ELSS Tax Saver Nifty LargeMidcap 250 Index Fund"
+    },
+    {
+     "code": 152327,
+     "from": "Zerodha Nifty 1D Rate Liquid ETF",
+     "to": "Zerodha CASE Nifty 1D Rate Liquid ETF"
+    },
+    {
+     "code": 152476,
+     "from": "Zerodha Gold ETF",
+     "to": "Zerodha CASE Gold ETF"
+    },
+    {
+     "code": 152667,
+     "from": "Zerodha Nifty 100 ETF",
+     "to": "Zerodha CASE Nifty 100 ETF"
+    },
+    {
+     "code": 152668,
+     "from": "Zerodha Nifty Midcap 150 ETF",
+     "to": "Zerodha CASE Nifty Midcap 150 ETF"
+    },
+    {
+     "code": 153011,
+     "from": "Zerodha Gold ETF FoF",
+     "to": "Zerodha CASE Gold ETF FoF"
+    },
+    {
+     "code": 153413,
+     "from": "Zerodha Silver ETF",
+     "to": "Zerodha CASE Silver ETF"
+    },
+    {
+     "code": 153436,
+     "from": "Zerodha Overnight Fund",
+     "to": "Zerodha CASE Overnight Fund"
+    },
+    {
+     "code": 153656,
+     "from": "Zerodha Silver ETF FoF",
+     "to": "Zerodha CASE Silver ETF FoF"
+    },
+    {
+     "code": 153757,
+     "from": "Zerodha Multi Asset Passive FoF",
+     "to": "Zerodha CASE Multi Asset Passive FoF"
+    },
+    {
+     "code": 153811,
+     "from": "Zerodha Nifty 8-13 Yr G-Sec ETF",
+     "to": "Zerodha CASE Nifty 8-13 Yr G-Sec ETF"
+    },
+    {
+     "code": 153837,
+     "from": "Zerodha Nifty Smallcap 100 ETF",
+     "to": "Zerodha CASE Nifty Smallcap 100 ETF"
+    },
+    {
+     "code": 153905,
+     "from": "Zerodha Nifty 50 ETF",
+     "to": "Zerodha CASE Nifty 50 ETF"
+    },
+    {
+     "code": 153906,
+     "from": "Zerodha Nifty 50 Index Fund",
+     "to": "Zerodha CASE Nifty 50 Index Fund"
+    },
+    {
+     "code": 153932,
+     "from": "Zerodha BSE SENSEX Index Fund",
+     "to": "Zerodha CASE BSE SENSEX Index Fund"
+    },
+    {
+     "code": 154109,
+     "from": "Zerodha Nifty Short Duration G-Sec Index Fund",
+     "to": "Zerodha CASE Nifty Short Duration G-Sec Index Fund"
+    },
+    {
+     "code": 154306,
+     "from": "Zerodha Nifty MidSmallcap400 50:50 Index Fund",
+     "to": "Zerodha CASE Nifty MidSmallcap400 50:50 Index Fund"
+    },
+    {
+     "code": 154321,
+     "from": "Zerodha Nifty LargeMidcap250 Plus 8-13 Yr G-Sec 70:30 Index Fund",
+     "to": "Zerodha CASE Nifty LargeMidcap250 Plus 8-13 Yr G-Sec 70:30 Index Fund"
+    },
+    {
+     "code": 154436,
+     "from": "Zerodha Life Cycle Fund 2036",
+     "to": "Zerodha CASE Life Cycle Fund 2036"
+    },
+    {
+     "code": 154437,
+     "from": "Zerodha Life Cycle Fund 2041",
+     "to": "Zerodha CASE Life Cycle Fund 2041"
+    },
+    {
+     "code": 154619,
+     "from": "Zerodha Arbitrage Fund",
+     "to": "Zerodha CASE Arbitrage Fund"
+    },
+    {
+     "code": 154697,
+     "from": "Zerodha Life Cycle Fund 2031",
+     "to": "Zerodha CASE Life Cycle Fund 2031"
+    },
+    {
+     "code": 154740,
+     "from": "ICICI Prudential Contra Fund - Direct Plan - Growth",
+     "to": "ICICI Prudential Contra Fund"
+    },
+    {
+     "code": 154741,
+     "from": "ICICI Prudential Contra Fund - Growth",
+     "to": "ICICI Prudential Contra Fund"
+    },
+    {
+     "code": 154742,
+     "from": "ICICI Prudential Contra Fund - IDCW",
+     "to": "ICICI Prudential Contra Fund"
+    },
+    {
+     "code": 154743,
+     "from": "ICICI Prudential Contra Fund - Direct Plan - IDCW",
+     "to": "ICICI Prudential Contra Fund"
+    },
+    {
+     "code": 154762,
+     "from": "Motilal Oswal Nifty REITs & Realty Index Fund - Direct",
+     "to": "Motilal Oswal Nifty REITs & Realty Index Fund"
+    },
+    {
+     "code": 154763,
+     "from": "Motilal Oswal Nifty REITs & Realty Index Fund - Regular",
+     "to": "Motilal Oswal Nifty REITs & Realty Index Fund"
+    },
+    {
+     "code": 154764,
+     "from": "Zerodha Nifty Next 100 ETF",
+     "to": "Zerodha CASE Nifty Next 100 ETF"
+    },
+    {
+     "code": 154769,
+     "from": "WhiteOak Capital Diversified Equity Small Cap Active FOF Regular Plan Growth",
+     "to": "WhiteOak Capital Diversified Equity Small Cap Active FOF"
+    },
+    {
+     "code": 154770,
+     "from": "WhiteOak Capital Diversified Equity Small Cap Active FOF Direct Plan Growth",
+     "to": "WhiteOak Capital Diversified Equity Small Cap Active FOF"
+    },
+    {
+     "code": 154771,
+     "from": "Aditya Birla Sun Life BSE Total Market Index Fund - Direct Plan - Growth Option",
+     "to": "Aditya Birla Sun Life BSE Total Market Index Fund"
+    },
+    {
+     "code": 154772,
+     "from": "Aditya Birla Sun Life BSE Toatl Market Index Fund - Regular Plan - Growth Option",
+     "to": "Aditya Birla Sun Life BSE Total Market Index Fund"
+    },
+    {
+     "code": 154775,
+     "from": "Mirae Asset Life Cycle Fund 2056 - Direct Plan - Growth",
+     "to": "Mirae Asset Life Cycle Fund 2056"
+    },
+    {
+     "code": 154776,
+     "from": "Mirae Asset Life Cycle Fund 2056 - Direct Plan - IDCW",
+     "to": "Mirae Asset Life Cycle Fund 2056"
+    },
+    {
+     "code": 154777,
+     "from": "Mirae Asset Life Cycle Fund 2056 - Regular Plan - Growth",
+     "to": "Mirae Asset Life Cycle Fund 2056"
+    },
+    {
+     "code": 154778,
+     "from": "Mirae Asset Life Cycle Fund 2056 - Regular Plan - IDCW",
+     "to": "Mirae Asset Life Cycle Fund 2056"
+    },
+    {
+     "code": 154780,
+     "from": "Carnelian Liquid Fund - Regular Plan - Growth",
+     "to": "Carnelian Liquid Fund"
+    },
+    {
+     "code": 154781,
+     "from": "Carnelian Liquid Fund - Regular Plan - Daily IDCW Reinvest",
+     "to": "Carnelian Liquid Fund"
+    },
+    {
+     "code": 154782,
+     "from": "Carnelian Liquid Fund - Direct Plan - Growth",
+     "to": "Carnelian Liquid Fund"
+    },
+    {
+     "code": 154783,
+     "from": "Carnelian Liquid Fund - Direct Plan - Weekly IDCW Reinvest",
+     "to": "Carnelian Liquid Fund"
+    },
+    {
+     "code": 154784,
+     "from": "Carnelian Liquid Fund - Direct Plan - Daily IDCW Reinvest",
+     "to": "Carnelian Liquid Fund"
+    },
+    {
+     "code": 154785,
+     "from": "Carnelian Small Cap Fund - Regular Plan - Growth",
+     "to": "Carnelian Small Cap Fund"
+    },
+    {
+     "code": 154786,
+     "from": "Carnelian Small Cap Fund - Regular Plan - IDCW",
+     "to": "Carnelian Small Cap Fund"
+    },
+    {
+     "code": 154787,
+     "from": "Carnelian Small Cap Fund - Direct Plan - Growth",
+     "to": "Carnelian Small Cap Fund"
+    },
+    {
+     "code": 154788,
+     "from": "Carnelian Small Cap Fund - Direct Plan - IDCW",
+     "to": "Carnelian Small Cap Fund"
+    },
+    {
+     "code": 154789,
+     "from": "Nippon India CRISIL -IBX FAR Gilt ETF",
+     "to": "Nippon India CRISIL-IBX FAR Gilt ETF"
+    },
+    {
+     "code": 154790,
+     "from": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70 30 Index Fund-Direct Plan-IDCW Option",
+     "to": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-sec 70:30 Index Fund"
+    },
+    {
+     "code": 154791,
+     "from": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70 30 Index Fund-IDCW Option",
+     "to": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-sec 70:30 Index Fund"
+    },
+    {
+     "code": 154792,
+     "from": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70 30 Index Fund-Growth Option",
+     "to": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-sec 70:30 Index Fund"
+    },
+    {
+     "code": 154793,
+     "from": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70 30 Index Fund-Direct Plan-Growth Option",
+     "to": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-sec 70:30 Index Fund"
+    },
+    {
+     "code": 154794,
+     "from": "Motilal Oswal Nifty Midcap150 Plus 8-13 yr G-Sec 70 30 Index Fund - Regular Growth",
+     "to": "Motilal Oswal Nifty Midcap150 Plus 8-13 yr G-Sec 70:30 Index Fund"
+    },
+    {
+     "code": 154795,
+     "from": "Motilal Oswal Nifty Midcap150 Plus 8-13 yr G-Sec 70 30 Index Fund - Direct Growth",
+     "to": "Motilal Oswal Nifty Midcap150 Plus 8-13 yr G-Sec 70:30 Index Fund"
+    },
+    {
+     "code": 154798,
+     "from": "Kotak Nifty 500 Index Fund - Direct Plan - Growth",
+     "to": "Kotak Nifty 500 Index Fund"
+    },
+    {
+     "code": 154799,
+     "from": "Kotak Nifty 500 Index Fund - Regular Plan - Growth",
+     "to": "Kotak Nifty 500 Index Fund"
+    },
+    {
+     "code": 154800,
+     "from": "Kotak Nifty 500 Index Fund - Regular Plan - IDCW Payout & Reinvestment",
+     "to": "Kotak Nifty 500 Index Fund"
+    },
+    {
+     "code": 154801,
+     "from": "Kotak Nifty 500 Index Fund - Direct Plan - IDCW Payout & Reinvestment",
+     "to": "Kotak Nifty 500 Index Fund"
+    },
+    {
+     "code": 154802,
+     "from": "JioBlackRock Income Plus Arbitrage Omni FOF - Direct Plan - Growth Option",
+     "to": "JioBlackRock Income Plus Arbitrage Omni FOF"
+    },
+    {
+     "code": 154803,
+     "from": "JioBlackRock Income Plus Arbitrage Omni FOF - Regular Plan - Growth Option",
+     "to": "JioBlackRock Income Plus Arbitrage Omni FOF"
+    },
+    {
+     "code": 154805,
+     "from": "Aditya Birla Sun Life Financial Services Sectoral Debt Fund Direct Growth",
+     "to": "Aditya Birla Sun Life Financial Services Sectoral Debt Fund"
+    },
+    {
+     "code": 154810,
+     "from": "Aditya Birla Sun Life Financial Services Sectoral Debt Fund Regular Growth",
+     "to": "Aditya Birla Sun Life Financial Services Sectoral Debt Fund"
+    },
+    {
+     "code": 154811,
+     "from": "Aditya Birla Sun Life Financial Services Sectoral Debt Fund Direct IDCW",
+     "to": "Aditya Birla Sun Life Financial Services Sectoral Debt Fund"
+    },
+    {
+     "code": 154812,
+     "from": "Aditya Birla Sun Life Financial Services Sectoral Debt Fund Regular IDCW",
+     "to": "Aditya Birla Sun Life Financial Services Sectoral Debt Fund"
+    },
+    {
+     "code": 154813,
+     "from": "Zerodha BSE TOP 10 BANKS ETF",
+     "to": "Zerodha CASE BSE TOP 10 BANKS ETF"
+    },
+    {
+     "code": 154814,
+     "from": "quant Nifty 50 Index Fund - Growth Option - Direct Plan",
+     "to": "quant Nifty 50 Index Fund"
+    },
+    {
+     "code": 154815,
+     "from": "quant Nifty 50 Index Fund - IDCW Option - Direct Plan",
+     "to": "quant Nifty 50 Index Fund"
+    },
+    {
+     "code": 154816,
+     "from": "quant Nifty 50 Index Fund - Growth Option - Regular Plan",
+     "to": "quant Nifty 50 Index Fund"
+    },
+    {
+     "code": 154817,
+     "from": "quant Nifty 50 Index Fund - IDCW Option - Regular Plan",
+     "to": "quant Nifty 50 Index Fund"
+    },
+    {
+     "code": 154818,
+     "from": "quant Nifty Midcap 150 Index Fund - Growth Option - Direct Plan",
+     "to": "quant Nifty Midcap 150 Index Fund"
+    },
+    {
+     "code": 154819,
+     "from": "quant Nifty Midcap 150 Index Fund - Growth Option - RegularPlan",
+     "to": "quant Nifty Midcap 150 Index Fund"
+    },
+    {
+     "code": 154820,
+     "from": "quant Nifty Midcap 150 Index Fund - IDCW Option - Regular Plan",
+     "to": "quant Nifty Midcap 150 Index Fund"
+    },
+    {
+     "code": 154821,
+     "from": "quant Nifty Midcap 150 Index Fund - IDCW Option - Direct Plan",
+     "to": "quant Nifty Midcap 150 Index Fund"
+    },
+    {
+     "code": 154822,
+     "from": "quant Nifty 100 Index Fund - Growth Option - Direct Plan",
+     "to": "quant Nifty 100 Index Fund"
+    },
+    {
+     "code": 154823,
+     "from": "quant Nifty 100 Index Fund - Growth Option - Regular Plan",
+     "to": "quant Nifty 100 Index Fund"
+    },
+    {
+     "code": 154824,
+     "from": "quant Nifty 100 Index Fund - IDCW Option - Direct Plan",
+     "to": "quant Nifty 100 Index Fund"
+    },
+    {
+     "code": 154825,
+     "from": "quant Nifty 100 Index Fund - IDCW Option - Regular Plan",
+     "to": "quant Nifty 100 Index Fund"
+    },
+    {
+     "code": 154827,
+     "from": "Motilal Oswal Multi Asset - Omni Fund of Funds - Direct Growth",
+     "to": "Motilal Oswal Multi Asset - Omni Fund of Funds"
+    },
+    {
+     "code": 154828,
+     "from": "Motilal Oswal Multi Asset - Omni Fund of Funds - Direct IDCW Payout",
+     "to": "Motilal Oswal Multi Asset - Omni Fund of Funds"
+    },
+    {
+     "code": 154830,
+     "from": "Motilal Oswal Multi Asset - Omni Fund of Funds - Regular Growth",
+     "to": "Motilal Oswal Multi Asset - Omni Fund of Funds"
+    },
+    {
+     "code": 154833,
+     "from": "Motilal Oswal Multi Asset - Omni Fund of Funds - Regular IDCW Payout",
+     "to": "Motilal Oswal Multi Asset - Omni Fund of Funds"
+    },
+    {
+     "code": 154834,
+     "from": "Mirae Asset Fixed Maturity Plan   Series VI  3 to 6 Months - Direct Plan - Growth",
+     "to": "Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months"
+    },
+    {
+     "code": 154835,
+     "from": "Mirae Asset Fixed Maturity Plan   Series VI  3 to 6 Months - Direct Plan - IDCW",
+     "to": "Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months"
+    },
+    {
+     "code": 154836,
+     "from": "Mirae Asset Fixed Maturity Plan   Series VI  3 to 6 Months - Regular Plan - Growth",
+     "to": "Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months"
+    },
+    {
+     "code": 154837,
+     "from": "Mirae Asset Fixed Maturity Plan   Series VI  3 to 6 Months - Regular Plan - IDCW",
+     "to": "Mirae Asset Fixed Maturity Plan - Series VI- 3 to 6 Months"
+    },
+    {
+     "code": 154839,
+     "from": "Axis Nifty EV & New Automotive Index Fund",
+     "to": "Axis Nifty EV & New Age Automotive Index Fund"
+    },
+    {
+     "code": 154840,
+     "from": "Choice Large & Mid Cap Fund - Growth - Regular Plan",
+     "to": "Choice Large & Mid Cap Fund"
+    },
+    {
+     "code": 154841,
+     "from": "Choice Large & Mid Cap Fund - Growth - Direct Plan",
+     "to": "Choice Large & Mid Cap Fund"
+    },
+    {
+     "code": 154842,
+     "from": "WhiteOak Capital Equity Savings Fund Direct Plan IDCW",
+     "to": "WhiteOak Capital Equity Savings Fund"
+    },
+    {
+     "code": 154843,
+     "from": "WhiteOak Capital Equity Savings Fund Regular Plan IDCW",
+     "to": "WhiteOak Capital Equity Savings Fund"
+    },
+    {
+     "code": 154844,
+     "from": "WhiteOak Capital Balanced Advantage Fund Direct Plan IDCW",
+     "to": "WhiteOak Capital Balanced Advantage Fund"
+    },
+    {
+     "code": 154845,
+     "from": "WhiteOak Capital Balanced Advantage Fund Regular Plan IDCW",
+     "to": "WhiteOak Capital Balanced Advantage Fund"
+    },
+    {
+     "code": 154846,
+     "from": "WhiteOak Capital Balanced Hybrid Fund Direct Plan IDCW",
+     "to": "WhiteOak Capital Balanced Hybrid Fund"
+    },
+    {
+     "code": 154847,
+     "from": "WhiteOak Capital Balanced Hybrid Fund Regular Plan IDCW",
+     "to": "WhiteOak Capital Balanced Hybrid Fund"
+    },
+    {
+     "code": 154848,
+     "from": "WhiteOak Capital Aggressive Hybrid Fund Direct Plan IDCW",
+     "to": "WhiteOak Capital Aggressive Hybrid Fund"
+    },
+    {
+     "code": 154849,
+     "from": "WhiteOak Capital Aggressive Hybrid Fund Regular Plan IDCW",
+     "to": "WhiteOak Capital Aggressive Hybrid Fund"
+    },
+    {
+     "code": 154850,
+     "from": "WhiteOak Capital Multi Asset Allocation Fund Direct Plan IDCW",
+     "to": "WhiteOak Capital Multi Asset Allocation Fund"
+    },
+    {
+     "code": 154851,
+     "from": "WhiteOak Capital Multi Asset Allocation Fund Regular Plan IDCW",
+     "to": "WhiteOak Capital Multi Asset Allocation Fund"
+    },
+    {
+     "code": 154853,
+     "from": "Navi Multi Asset Omni Fund of Fund Direct Growth",
+     "to": "Navi Multi Asset Omni FoF"
+    },
+    {
+     "code": 154854,
+     "from": "Navi Multi Asset Omni Funf of Fund Regular Growth",
+     "to": "Navi Multi Asset Omni FoF"
+    }
+   ],
+   "statusChanged": [
+    {
+     "code": 100678,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 118404,
+     "from": "nav-stale",
+     "to": "active"
+    },
+    {
+     "code": 120771,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 139709,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 139710,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 139711,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 139712,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 148749,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 148750,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149232,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149233,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149234,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149235,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149277,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149278,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149279,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149280,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149306,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149307,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149308,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 149309,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 151455,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 151456,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 151862,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 151863,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 151864,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 151865,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 154360,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 154432,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 154462,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 154508,
+     "from": "nav-stale",
+     "to": "active"
+    },
+    {
+     "code": 154587,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 154707,
+     "from": "awaiting-first-nav",
+     "to": "no-nav"
+    },
+    {
+     "code": 154709,
+     "from": "awaiting-first-nav",
+     "to": "no-nav"
+    },
+    {
+     "code": 154710,
+     "from": "active",
+     "to": "nav-stale"
+    },
+    {
+     "code": 154725,
+     "from": "awaiting-first-nav",
+     "to": "no-nav"
+    },
+    {
+     "code": 154729,
+     "from": "awaiting-first-nav",
+     "to": "no-nav"
+    },
+    {
+     "code": 154740,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154741,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154742,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154743,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154762,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154763,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154764,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154769,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154770,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154771,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154772,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154774,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154775,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154776,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154777,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154778,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154780,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154781,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154782,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154783,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154784,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154785,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154786,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154787,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154788,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154789,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154790,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154791,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154792,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154793,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154794,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154795,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154798,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154799,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154800,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154801,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154802,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154803,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154804,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154805,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154810,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154811,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154812,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154813,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154814,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154815,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154816,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154817,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154818,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154819,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154820,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154821,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154822,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154823,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154824,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154825,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154826,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154827,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154828,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154830,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154833,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154834,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154835,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154836,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154837,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154838,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154839,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154840,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154841,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154842,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154843,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154844,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154845,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154846,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154847,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154848,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154849,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154850,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154851,
+     "from": "no-nav",
+     "to": "active"
+    },
+    {
+     "code": 154852,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154853,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    },
+    {
+     "code": 154854,
+     "from": "awaiting-first-nav",
+     "to": "active"
+    }
+   ]
+  }
+ ]
 }
